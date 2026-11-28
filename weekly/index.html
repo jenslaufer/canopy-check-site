@@ -82,7 +82,7 @@
      "name": "Do you have a backtest or a track record?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No track record yet. We started publishing in [month 2026]. We do not publish trading backtests. You get the full history as CSV to run your own."
+      "text": "No track record yet. We do not publish trading backtests. You get the full history as CSV to run your own."
      }
     },
     {
@@ -98,7 +98,7 @@
      "name": "Can I cancel or get a refund?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period. [If the first month is no use to you, email us within 14 days of your first payment and we refund it in full.]"
+      "text": "Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period."
      }
     }
    ]
@@ -122,7 +122,7 @@
 <h1 class="h1" id="w-title">Weekly activity indices from orbit, as CSV, for 49 € a month</h1>
 <div class="p-hero-grid">
 <div>
-<p class="lead">Oblique Weekly turns free Copernicus satellite data into weekly indices for commodity and macro traders. Each <span class="ph">[Monday]</span> you get a short report and the CSV files behind it.</p>
+<p class="lead">Oblique Weekly turns free Copernicus satellite data into weekly indices for commodity and macro traders. Each Monday you get a short report and the CSV files behind it.</p>
 <div class="actions"><a class="btn" href="#pricing">Get Oblique Weekly</a></div>
 <p class="note">49 € a month or 490 € a year. Card payment via Stripe. Cancel online at any time.</p>
 </div>
@@ -164,7 +164,7 @@
 <p class="label side">Sentinel-5P</p>
 <div class="main-wide">
 <h2 class="h2" id="no2">Industrial activity index (Sentinel-5P NO<sub>2</sub>)</h2>
-<p class="lead" style="margin-top:24px">Regions: China, Germany, US Gulf Coast. <span class="ph">[Exact areas to be fixed, e.g. named industrial clusters.]</span></p>
+<p class="lead" style="margin-top:24px">Regions: China, Germany, US Gulf Coast.</p>
 <dl class="facets" style="margin-top:48px">
 <div><dt>What it measures</dt><dd>Nitrogen dioxide in the lower atmosphere over industrial areas, measured once a day by the TROPOMI instrument on Sentinel-5P. NO<sub>2</sub> comes mostly from burning fuel, so more factory and power-plant activity raises it.</dd></div>
 <div><dt>Its limit</dt><dd>Clouds and snow block the measurement. Wind and sunlight change NO<sub>2</sub> levels from day to day, and levels follow the seasons. We adjust for weather and show the share of usable observations for each week. Traffic and power plants emit NO<sub>2</sub> as well, so the index tracks combustion activity in a region broadly.</dd></div>
@@ -172,7 +172,7 @@
 <p>A Banque de France working paper tested daily Sentinel-5P NO<sub>2</sub> data on 33 countries. Models that used NO<sub>2</sub> nowcast monthly industrial production better than benchmark models built on PMIs. NO<sub>2</sub> data also detected turning points about 2.5 months earlier than official monthly data. The sample ran from December 2018 to 2020, and the gains were largest during the Covid shock. Our index uses the same sensor with our own weather adjustment. We have not repeated the paper’s test.</p>
 <div class="cite">
 <p>Source: Bricongne, Meunier and Pical, “Can satellite data on air pollution predict industrial production?”, Banque de France Working Paper No. 847, November 2021.</p>
-<p><span class="ph">[Link: <a href="https://www.banque-france.fr/system/files/2023-01/wp847.pdf">https://www.banque-france.fr/system/files/2023-01/wp847.pdf</a>]</span></p>
+<p><a href="https://www.banque-france.fr/system/files/2023-01/wp847.pdf">Read the paper (PDF)</a></p>
 </div>
 </dd></div>
 </dl>
@@ -198,32 +198,14 @@
 </div>
 <table class="src">
 <thead><tr><th scope="col">Index</th><th scope="col">Sensor</th><th scope="col">Data source</th><th scope="col">Resolution</th><th scope="col">First year in our history</th></tr></thead>
-<tbody><tr><th scope="row" data-label="Index">Industrial activity</th><td data-label="Sensor">TROPOMI on Sentinel-5P (ESA/Copernicus)</td><td data-label="Data source">Copernicus, via Google Earth Engine</td><td data-label="Resolution">about 5.5 × 3.5 km, daily</td><td data-label="First year"><span class="ph">[2019]</span></td></tr></tbody>
+<tbody><tr><th scope="row" data-label="Index">Industrial activity</th><td data-label="Sensor">TROPOMI on Sentinel-5P (ESA/Copernicus)</td><td data-label="Data source">Copernicus, via Google Earth Engine</td><td data-label="Resolution">about 5.5 × 3.5 km, daily</td><td data-label="First year">2019</td></tr></tbody>
 </table>
 <div class="notes">
 <p><strong>Weekly cadence.</strong> Each issue covers the latest complete week.</p>
 <p><strong>Weather and season.</strong> NO<sub>2</sub> values are adjusted for weather, then compared with the same week in earlier years. The method note gives the model and its weather inputs.</p>
 <p><strong>Gaps.</strong> When a region has too few usable observations in a week, we mark that week as low coverage in the CSV and shade it on the chart. We leave the gap visible and do not fill it with interpolated values.</p>
-<p><strong>What we do not have yet.</strong> A track record. Oblique Weekly started publishing in <span class="ph">[month 2026]</span>. The CSV history goes back to the first year in the table above, so you can test each index against your own series before you rely on it.</p>
+<p><strong>What we do not have yet.</strong> A track record. Oblique Weekly is new. The CSV history goes back to 2019, so you can test each index against your own series before you rely on it.</p>
 </div>
-</div>
-</section>
-
-<section class="sec" aria-labelledby="chart">
-<div class="wrap split">
-<h2 class="label side" id="chart">Sample chart</h2>
-<figure class="chart-fig main-wide">
-<p class="label label-plain">Illustration</p>
-<svg class="chart" viewBox="0 0 720 300" role="img" aria-labelledby="chart-ph">
-<g class="c-bands"><rect x="62.8" y="24" width="38.8" height="244"/><rect x="243.7" y="24" width="12.9" height="244"/><rect x="450.5" y="24" width="25.8" height="244"/></g>
-<path class="c-axis" d="M24 24V268H696M24 268v6M192 268v6M360 268v6M528 268v6M696 268v6"/>
-<path class="c-avg" d="M24 105.3L36.9 104.3L49.8 104L62.8 104.3L75.7 105.3L88.6 107L101.5 109.3L114.5 112.1L127.4 115.6L140.3 119.5L153.2 123.9L166.2 128.6L179.1 133.7L192 139L204.9 144.5L217.8 150L230.8 155.5L243.7 161L256.6 166.3L269.5 171.4L282.5 176.1L295.4 180.5L308.3 184.4L321.2 187.9L334.2 190.7L347.1 193L360 194.7L372.9 195.7L385.8 196L398.8 195.7L411.7 194.7L424.6 193L437.5 190.7L450.5 187.9L463.4 184.4L476.3 180.5L489.2 176.1L502.2 171.4L515.1 166.3L528 161L540.9 155.5L553.8 150L566.8 144.5L579.7 139L592.6 133.7L605.5 128.6L618.5 123.9L631.4 119.5L644.3 115.6L657.2 112.1L670.2 109.3L683.1 107L696 105.3"/>
-<path class="c-cur" d="M24 105.3L36.9 103.7L49.8 103.6L62.8 105.6L75.7 109.9L88.6 116.2L101.5 124L114.5 132L127.4 139.4L140.3 145L153.2 148.2L166.2 148.8L179.1 147.3L192 144.4L204.9 141.3L217.8 139L230.8 138.6L243.7 140.6L256.6 145.2L269.5 151.8L282.5 159.8L295.4 168L308.3 175.4L321.2 181.3L334.2 185.2L347.1 187.2L360 187.8L372.9 187.8L385.8 188L398.8 191.3L411.7 195.9L424.6 201.7L437.5 208.3L450.5 214.5L463.4 219.5L476.3 222L489.2 221.4L502.2 217.4L515.1 210.1L528 200.3L540.9 189.2"/>
-</svg>
-<p class="chart-ph" id="chart-ph"><span class="ph">[CHART PLACEHOLDER: China industrial activity index (Sentinel-5P NO2), weekly, weather-adjusted, [2019]–today. Solid line: this year. Dashed line: same week, average of prior years. Grey bands: low-coverage weeks. Axis: index, [2019 average = 100].]</span></p>
-<figcaption>China industrial activity index, weekly, from Sentinel-5P NO<sub>2</sub> data. Grey bands mark weeks with low coverage. This chart is free and updates every week.</figcaption>
-<div class="actions" style="margin-top:32px"><a class="btn" href="#pricing">Get Oblique Weekly</a></div>
-</figure>
 </div>
 </section>
 
@@ -243,8 +225,7 @@
 <tr><td></td><td><a class="btn" href="#">Start monthly</a></td><td><a class="btn" href="#">Start yearly</a></td></tr>
 </tbody>
 </table>
-<p class="note"><span class="ph">[Checkout link pending]</span></p>
-<p style="margin-top:24px">Checkout runs on Stripe. No call, no contract. When you cancel, access runs until the end of the period you paid for. <span class="ph">[Prices incl./excl. VAT: to be decided.]</span></p>
+<p style="margin-top:24px">Checkout runs on Stripe. No call, no contract. When you cancel, access runs until the end of the period you paid for.</p>
 </div>
 </div>
 </section>
@@ -256,28 +237,9 @@
 <details><summary>Why not pull the data myself?</summary><div><p>You can. Every source is public and listed above. The work sits in the processing: daily Sentinel-5P files, cloud and snow masking, a weather model, region masks and a weekly run that does not break. If you already run that pipeline, you probably do not need this. If you would rather spend those hours on your own analysis, 49 € a month buys the cleaned series.</p></div></details>
 <details><summary>How is this different from PMI?</summary><div><p>PMI is a monthly survey of purchasing managers. The NO<sub>2</sub> index measures emissions over industrial areas every week. They answer different questions, and many readers will use both. In the Banque de France study, models with daily NO<sub>2</sub> nowcast industrial production better than PMI-based benchmarks. That sample was short (December 2018 to 2020) and included the Covid shock.</p></div></details>
 <details><summary>What happens when clouds block the data?</summary><div><p>Clouds and snow block NO<sub>2</sub> readings. Each CSV row carries a coverage value, and the chart shades weeks with low coverage. We do not fill gaps with estimates.</p></div></details>
-<details><summary>Do you have a backtest or a track record?</summary><div><p>No track record yet. We started publishing in <span class="ph">[month 2026]</span>. We do not publish trading backtests. You get the full history as CSV to run your own.</p></div></details>
+<details><summary>Do you have a backtest or a track record?</summary><div><p>No track record yet. We do not publish trading backtests. You get the full history as CSV to run your own.</p></div></details>
 <details><summary>Are these satellite photos of tanks or ships?</summary><div><p>No. The indices come from gas concentrations, heat signals and radar detections measured from orbit. We do not use high-resolution photos and we do not measure tank levels.</p></div></details>
-<details><summary>Can I cancel or get a refund?</summary><div><p>Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period. <span class="ph">[If the first month is no use to you, email us within 14 days of your first payment and we refund it in full.]</span></p></div></details>
-</div>
-</div>
-</section>
-
-<section class="sec" aria-labelledby="sample">
-<div class="wrap">
-<div class="optin">
-<div class="stack">
-<h2 class="h2" id="sample">Read a full issue first</h2>
-<p>We email you a complete sample issue with its CSV files, so you can check the data before you pay.</p>
-</div>
-<form action="#" aria-describedby="optin-closed">
-<label for="optin-email">Email address</label>
-<input id="optin-email" type="email" name="email" autocomplete="email" disabled>
-<label class="check"><input type="checkbox" name="consent" disabled><span>I want the free sample issue. Oblique Data may also email me about its data products, including new reports and offers. I can unsubscribe at any time with the link in every email. Details in the <a href="/privacy/">privacy policy</a>.</span></label>
-<button class="btn" type="submit" disabled>Email me the sample</button>
-<p class="note">We send a confirmation link first. The sample arrives after you click it.</p>
-<p class="ph-block" id="optin-closed"><span class="ph">[Sign-up opens at launch]</span></p>
-</form>
+<details><summary>Can I cancel or get a refund?</summary><div><p>Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period.</p></div></details>
 </div>
 </div>
 </section>
@@ -293,7 +255,7 @@
 <footer class="site-foot">
 <div class="wrap foot-grid">
 <p><a class="brand" href="/"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="logo-frame" x="1" y="1" width="22" height="22"/><path class="logo-ray" d="M2 22 22 8"/></svg><span>Oblique Data</span></a></p>
-<p>Oblique Data, headquartered in Singapore, with an office in Zug, Switzerland. Contains modified Copernicus Sentinel data <span class="ph">[2026]</span>. For information only, not investment advice.</p>
+<p>Oblique Data, headquartered in Singapore, with an office in Zug, Switzerland. Contains modified Copernicus Sentinel data 2026. For information only, not investment advice.</p>
 <ul class="foot-links"><li><a href="/legal/">Legal notice</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/careers/">Careers</a></li></ul>
 </div>
 </footer>
