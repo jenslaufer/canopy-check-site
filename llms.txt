@@ -1,0 +1,27 @@
+# Oblique Data
+
+> Oblique Data turns unconventional sources into clean, documented data series for traders, analysts, carbon buyers and public-sector teams: measurements from orbit, ship and aircraft signals, public registries and web data. We name every source and every limit, so you can check the work.
+
+Oblique Weekly is a weekly industrial activity index from Sentinel-5P NO2, as a short report and CSV files, for 49 € a month or 490 € a year. Studies are fixed-price analyses of one site, project or region. Operator: Solytics GmbH, Karlstein am Main, Germany.
+
+## Product
+
+- [Oblique Weekly](https://obliquedata.com/weekly/index.md): Weekly activity indices from orbit, as CSV, for 49 € a month; method, sources, limits, pricing and FAQ
+
+## Research
+
+- [Research](https://obliquedata.com/research/index.md): Our own analyses on public data. Every study states its status.
+- [Reading China's industrial cycle from NO2](https://obliquedata.com/research/china-no2/index.md): Does weekly NO2 over China's industrial regions turn before the official industrial production figures do?
+- [Does the protected forest still stand? A second look at a REDD+ project](https://obliquedata.com/research/redd-forest-check/index.md): How much forest has a REDD+ project in the Brazilian Amazon kept since its start, compared with similar forest outside the project?
+- [Ships at anchor: port congestion from radar](https://obliquedata.com/research/port-congestion-radar/index.md): Can weekly radar passes show when ships start to queue at a major port, before freight rates and official port statistics react?
+
+## Company
+
+- [Oblique Data](https://obliquedata.com/index.md): What we do, three areas, how we work, products
+- [Work at Oblique Data](https://obliquedata.com/careers/index.md): How we work and open roles
+- [Geospatial ML Engineer](https://obliquedata.com/careers/geospatial-ml-engineer/index.md): Full-time, remote (EU time zones)
+
+## Optional
+
+- [Legal notice](https://obliquedata.com/legal/)
+- [Privacy policy](https://obliquedata.com/privacy/)
