@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oblique Weekly · Weekly activity indices from orbit, as CSV, for 49 € a month</title>
-<meta name="description" content="Oblique Weekly turns free Copernicus satellite data into weekly indices for commodity and macro traders: a short report and the CSV files behind it. 49 € a month or 490 € a year.">
+<title>Oblique Weekly · A free weekly index of industrial activity, measured from orbit</title>
+<meta name="description" content="Oblique Weekly is a free weekly index of industrial activity from Copernicus Sentinel-5P data: a short note and the CSV files behind it, every Monday.">
 <link rel="canonical" href="https://obliquedata.com/weekly/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Oblique Data">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="Oblique Weekly · Weekly activity indices from orbit, as CSV, for 49 € a month">
-<meta property="og:description" content="Oblique Weekly turns free Copernicus satellite data into weekly indices for commodity and macro traders: a short report and the CSV files behind it. 49 € a month or 490 € a year.">
+<meta property="og:title" content="Oblique Weekly · A free weekly index of industrial activity, measured from orbit">
+<meta property="og:description" content="Oblique Weekly is a free weekly index of industrial activity from Copernicus Sentinel-5P data: a short note and the CSV files behind it, every Monday.">
 <meta property="og:url" content="https://obliquedata.com/weekly/">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#E7E9EC" media="(prefers-color-scheme: light)">
@@ -33,22 +33,13 @@
     "@type": "Brand",
     "name": "Oblique Data"
    },
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Monthly",
-     "price": "49.00",
-     "priceCurrency": "EUR",
-     "url": "https://obliquedata.com/weekly/"
-    },
-    {
-     "@type": "Offer",
-     "name": "Yearly",
-     "price": "490.00",
-     "priceCurrency": "EUR",
-     "url": "https://obliquedata.com/weekly/"
-    }
-   ]
+   "offers": {
+    "@type": "Offer",
+    "name": "Free",
+    "price": "0",
+    "priceCurrency": "EUR",
+    "url": "https://obliquedata.com/weekly/"
+   }
   },
   {
    "@type": "FAQPage",
@@ -58,7 +49,7 @@
      "name": "Why not pull the data myself?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "You can. Every source is public and listed above. The work sits in the processing: daily Sentinel-5P files, cloud and snow masking, a weather model, region masks and a weekly run that does not break. If you already run that pipeline, you probably do not need this. If you would rather spend those hours on your own analysis, 49 € a month buys the cleaned series."
+      "text": "You can. Every source is public and listed above. The work sits in the processing: daily Sentinel-5P files, cloud and snow masking, a weather model, region masks and a weekly run that does not break. If you already run that pipeline, you probably do not need this. If you would rather spend those hours on your own analysis, take the cleaned series for free."
      }
     },
     {
@@ -95,10 +86,10 @@
     },
     {
      "@type": "Question",
-     "name": "Can I cancel or get a refund?",
+     "name": "Why is it free?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period. If the first month is no use to you, email us within 14 days of your first payment and we refund it in full."
+      "text": "Oblique Weekly shows our methods in public. Our work for clients is custom data programmes. The weekly index lets you judge our work before you talk to us."
      }
     }
    ]
@@ -119,12 +110,12 @@
 <section class="p-hero" aria-labelledby="w-title">
 <div class="wrap">
 <p class="label">Oblique Weekly</p>
-<h1 class="h1" id="w-title">Weekly activity indices from orbit, as CSV, for 49 € a month</h1>
+<h1 class="h1" id="w-title">A free weekly index of industrial activity, measured from orbit</h1>
 <div class="p-hero-grid">
 <div>
-<p class="lead">Oblique Weekly turns free Copernicus satellite data into weekly indices for commodity and macro traders. Each Monday you get a short report and the CSV files behind it.</p>
-<div class="actions"><a class="btn" href="#pricing">Get Oblique Weekly</a></div>
-<p class="note">49 € a month or 490 € a year. Card payment via Stripe. Cancel online at any time.</p>
+<p class="lead">Oblique Weekly is our free public index of industrial activity, built from Copernicus satellite data. Each Monday you get a short note and the CSV files behind it.</p>
+<div class="actions"><a class="btn" href="#sample">Get it by email</a></div>
+<p class="note">Free. No account, no payment.</p>
 </div>
 <dl class="spec">
 <div><dt>Sensor</dt><dd>TROPOMI on Sentinel-5P (ESA/Copernicus)</dd></div>
@@ -222,29 +213,17 @@
 </svg>
 <p class="chart-ph" id="chart-ph">China industrial activity index (Sentinel-5P NO<sub>2</sub>), weekly, weather-adjusted. Solid line: this year. Dashed line: same week, average of prior years. Grey bands: low-coverage weeks.</p>
 <figcaption>Illustration of the weekly chart format. The live chart is published with every issue.</figcaption>
-<div class="actions" style="margin-top:32px"><a class="btn" href="#pricing">Get Oblique Weekly</a></div>
+<div class="actions" style="margin-top:32px"><a class="btn" href="#sample">Get it by email</a></div>
 </figure>
 </div>
 </section>
 
-<section class="sec" id="pricing" aria-labelledby="pricing-title">
+<section class="sec" id="free" aria-labelledby="free-title">
 <div class="wrap split">
-<h2 class="label side" id="pricing-title">Pricing</h2>
+<h2 class="label side" id="free-title">Why it is free</h2>
 <div class="main-wide">
-<p class="statement">The satellite data products we found for commodity markets are sold to funds, mostly by quote and after a sales process. Oblique Weekly is priced for individuals who pay by card.</p>
-<table class="pricing" style="margin-top:48px">
-<thead><tr><td></td><th scope="col">Monthly</th><th scope="col">Yearly</th></tr></thead>
-<tbody>
-<tr><th scope="row">Price</th><td class="amount">49 € a month</td><td class="amount">490 € a year (two months free)</td></tr>
-<tr><th scope="row">Weekly report</th><td>yes</td><td>yes</td></tr>
-<tr><th scope="row">CSV files and full history</th><td>yes</td><td>yes</td></tr>
-<tr><th scope="row">Chart pages</th><td>yes</td><td>yes</td></tr>
-<tr><th scope="row">Cancel</th><td>online, any time</td><td>online, any time</td></tr>
-<tr><td></td><td><a class="btn" href="#">Start monthly</a></td><td><a class="btn" href="#">Start yearly</a></td></tr>
-</tbody>
-</table>
-<p class="note">Secure checkout with Stripe.</p>
-<p style="margin-top:24px">Checkout runs on Stripe. No call, no contract. When you cancel, access runs until the end of the period you paid for. Prices include VAT where it applies.</p>
+<p class="statement">Oblique Weekly is free. It shows how we work: open sources, stated limits and data you can check yourself. If you need a series like this for your own question, such as a region, a commodity or a single site, we build it as a data programme.</p>
+<div class="actions" style="margin-top:32px"><a class="btn" href="mailto:hello@obliquedata.com">Talk to us</a></div>
 </div>
 </div>
 </section>
@@ -253,12 +232,12 @@
 <div class="wrap split">
 <h2 class="label side" id="faq">FAQ</h2>
 <div class="faq main">
-<details><summary>Why not pull the data myself?</summary><div><p>You can. Every source is public and listed above. The work sits in the processing: daily Sentinel-5P files, cloud and snow masking, a weather model, region masks and a weekly run that does not break. If you already run that pipeline, you probably do not need this. If you would rather spend those hours on your own analysis, 49 € a month buys the cleaned series.</p></div></details>
+<details><summary>Why not pull the data myself?</summary><div><p>You can. Every source is public and listed above. The work sits in the processing: daily Sentinel-5P files, cloud and snow masking, a weather model, region masks and a weekly run that does not break. If you already run that pipeline, you probably do not need this. If you would rather spend those hours on your own analysis, take the cleaned series for free.</p></div></details>
 <details><summary>How is this different from PMI?</summary><div><p>PMI is a monthly survey of purchasing managers. The NO<sub>2</sub> index measures emissions over industrial areas every week. They answer different questions, and many readers will use both. In the Banque de France study, models with daily NO<sub>2</sub> nowcast industrial production better than PMI-based benchmarks. That sample was short (December 2018 to 2020) and included the Covid shock.</p></div></details>
 <details><summary>What happens when clouds block the data?</summary><div><p>Clouds and snow block NO<sub>2</sub> readings. Each CSV row carries a coverage value, and the chart shades weeks with low coverage. We do not fill gaps with estimates.</p></div></details>
 <details><summary>Do you have a backtest or a track record?</summary><div><p>No track record yet. We do not publish trading backtests. You get the full history as CSV to run your own.</p></div></details>
 <details><summary>Are these satellite photos of tanks or ships?</summary><div><p>No. The indices come from gas concentrations, heat signals and radar detections measured from orbit. We do not use high-resolution photos and we do not measure tank levels.</p></div></details>
-<details><summary>Can I cancel or get a refund?</summary><div><p>Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period. If the first month is no use to you, email us within 14 days of your first payment and we refund it in full.</p></div></details>
+<details><summary>Why is it free?</summary><div><p>Oblique Weekly shows our methods in public. Our work for clients is custom data programmes. The weekly index lets you judge our work before you talk to us.</p></div></details>
 </div>
 </div>
 </section>
@@ -268,7 +247,7 @@
 <div class="optin">
 <div class="stack">
 <h2 class="h2" id="sample">Read a full issue first</h2>
-<p>We email you a complete sample issue with its CSV files, so you can check the data before you pay.</p>
+<p>We email you a complete sample issue with its CSV files, so you can check the data before you rely on it.</p>
 </div>
 <form action="#" aria-describedby="optin-closed">
 <label for="optin-email">Email address</label>
@@ -284,9 +263,9 @@
 
 <section class="final band" aria-labelledby="start">
 <div class="wrap">
-<h2 class="h2" id="start">Start with this week’s issue</h2>
-<p class="lead">49 € a month or 490 € a year. You get the report, the CSV files and the full history from the first issue.</p>
-<div class="actions"><a class="btn" href="#pricing">Get Oblique Weekly</a></div>
+<h2 class="h2" id="start">Need a series for your own question?</h2>
+<p class="lead">Tell us the place, the period and what you need to know. We reply within two working days.</p>
+<div class="actions"><a class="btn" href="mailto:hello@obliquedata.com">Talk to us</a></div>
 </div>
 </section>
 </main>

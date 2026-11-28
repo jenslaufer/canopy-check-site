@@ -6,7 +6,7 @@ Unconventional data · Economy · Environment · Security
 
 Oblique Data turns unconventional sources into clean, documented data series for traders, analysts, carbon buyers and public-sector teams: measurements from orbit, ship and aircraft signals, public registries and web data. We name every source and every limit, so you can check the work.
 
-[See Oblique Weekly](https://obliquedata.com/weekly/) · [Read our research](https://obliquedata.com/research/)
+[Talk to us](mailto:hello@obliquedata.com) · [See the free weekly index](https://obliquedata.com/weekly/)
 
 ## What we do
 
@@ -24,13 +24,13 @@ Many useful signals about the economy and the planet sit outside official statis
 
 - **Open sources first.** Copernicus Sentinel missions, NASA and NOAA instruments, public registries and open web data. Where we can, we use inputs anyone can download, so you can check our numbers.
 - **Limits stated up front.** Each series comes with its coverage per week and a method note. We mark gaps and do not fill them with estimates.
-- **Fixed scope, fixed price.** Subscriptions for recurring series, fixed-price studies for a single question. No hourly billing.
+- **Scoped per question.** Each programme starts with a defined question, a data plan and agreed deliverables. No hourly billing.
 
 ## Products
 
-**[Oblique Weekly](https://obliquedata.com/weekly/).** A weekly industrial activity index from Sentinel-5P NO2, as a short report and CSV files. 49 € a month or 490 € a year.
+**Data programmes.** We build the data you need for a question no existing source answers: new sources, our own sensors where needed, analysis and a written study. Scoped per project. [Talk to us](mailto:hello@obliquedata.com)
 
-**Studies.** A fixed-price analysis of one site, project or region: for example a forest-carbon project before you buy its credits, or activity at a port over five years. You get a written report with maps, data and method. Ask for a study: hello@obliquedata.com
+**[Oblique Weekly](https://obliquedata.com/weekly/).** Our free public index of industrial activity from Sentinel-5P NO2, every Monday, with CSV files and method. It shows how we work.
 
 ## Research
 
