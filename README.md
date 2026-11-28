@@ -2,7 +2,7 @@
 
 Company site for Oblique Data: satellite measurements turned into documented data series, the Oblique Weekly product, research notes and careers.
 
-Live at [obliquedata.com](https://obliquedata.com). Static HTML, no build step, served by GitHub Pages. Operator: Solytics GmbH.
+Live at [obliquedata.com](https://obliquedata.com). Static HTML, no build step, served by GitHub Pages. Operator: Singapore company (headquarters), office in Zug, Switzerland.
 
 - Copy comes from `canopy-check` `marketing/copy.md` (private repo). Edit the copy there first, then the page here. Text in `[square brackets]` is an open placeholder from the copy; it stays visible on the page (styled by `.ph`) until it has a real value. This repo is public: no internal research or business data.
 - `index.html`: homepage. The hero graphic is an inline SVG of a tile seen from orbit under low sun; the amber line measures the longest shadow. Organization JSON-LD.
