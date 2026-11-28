@@ -6,10 +6,10 @@ Live at [obliquedata.com](https://obliquedata.com). Static HTML, no build step, 
 
 - Copy comes from `canopy-check` `marketing/copy.md` (private repo). Edit the copy there first, then the page here. The site carries no placeholders (removed 2026-11-28); open values live in the copy's open points. This repo is public: no internal research or business data.
 - `index.html`: homepage. The hero graphic is an inline SVG of a tile seen from orbit under low sun; the amber line measures the longest shadow. Organization JSON-LD.
-- `weekly/index.html`: Oblique Weekly product page. Launches with the NO2 index only; gas flaring and vessel counts sit in an "In development" block without source credits (their sources need commercial licences). Product/Offer and FAQPage JSON-LD; the FAQPage text mirrors the visible FAQ. The Stripe buttons have no checkout link yet (`href="#"`). The sample chart and the sample-issue sign-up were removed until they work.
+- `weekly/index.html`: Oblique Weekly product page. Launches with the NO2 index only; gas flaring and vessel counts sit in an "In development" block without source credits (their sources need commercial licences). Product/Offer and FAQPage JSON-LD; the FAQPage text mirrors the visible FAQ. The Stripe buttons have no checkout link yet (`href="#"`). The sample chart is a labelled illustration; the sample-issue sign-up is disabled until the first issue.
 - `research/` index plus one page per study (`china-no2/`, `redd-forest-check/`, `port-congestion-radar/`). Every study shows its status label; no results until the pipeline has produced them.
 - `careers/` and `careers/geospatial-ml-engineer/`. No JobPosting JSON-LD until salary and start date are real (TODO comment in the page).
-- `legal/` (legal notice / Impressum) and `privacy/` (draft, marked for review): noindex, not in the sitemap.
+- `legal/` (legal notice / Impressum) and `privacy/`: noindex, not in the sitemap.
 - `assets/site.css`: one shared stylesheet for every page. Palette "Raking Light" (`canopy-check` `design/palette.md`), light theme first, dark theme via `prefers-color-scheme`. Amber is the only call-to-action colour.
 - `fonts/`: self-hosted Schibsted Grotesk, IBM Plex Sans and IBM Plex Mono (SIL OFL 1.1, see `fonts/OFL.txt`). The site makes no third-party requests: no CDNs, no analytics, no cookies, no JavaScript.
 - Pages live at `<dir>/index.html`. Link and list them with a trailing slash (`/research/china-no2/`): GitHub Pages answers the slashless form with a 301. Use root-relative paths (`/assets/site.css`).

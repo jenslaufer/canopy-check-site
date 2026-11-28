@@ -35,6 +35,7 @@ You build the models and pipelines that turn satellite data into our products. Y
 ## What we offer
 
 - Remote work and flexible hours within the core window.
+- 30 days of paid holiday, the equipment you choose, and a yearly budget for training and conferences.
 - Work on open data with methods you can publish.
 
 ## How to apply

@@ -25,7 +25,7 @@ Oblique Weekly does that work each week and publishes the result with its gaps m
 
 ## Industrial activity index (Sentinel-5P NO2)
 
-Regions: China, Germany, US Gulf Coast.
+Regions: China, Germany, US Gulf Coast. Each region covers its main industrial clusters.
 
 **What it measures:** Nitrogen dioxide in the lower atmosphere over industrial areas, measured once a day by the TROPOMI instrument on Sentinel-5P. NO2 comes mostly from burning fuel, so more factory and power-plant activity raises it.
 
@@ -57,6 +57,12 @@ Every index is built from data anyone can download. We name each source so you c
 
 **What we do not have yet.** A track record. Oblique Weekly is new. The CSV history goes back to 2019, so you can test each index against your own series before you rely on it.
 
+## Sample chart
+
+China industrial activity index (Sentinel-5P NO2), weekly, weather-adjusted. Solid line: this year. Dashed line: same week, average of prior years. Grey bands: low-coverage weeks.
+
+Illustration of the weekly chart format. The live chart is published with every issue.
+
 ## Pricing
 
 The satellite data products we found for commodity markets are sold to funds, mostly by quote and after a sales process. Oblique Weekly is priced for individuals who pay by card.
@@ -69,7 +75,9 @@ The satellite data products we found for commodity markets are sold to funds, mo
 | Chart pages | yes | yes |
 | Cancel | online, any time | online, any time |
 
-Checkout runs on Stripe. No call, no contract. When you cancel, access runs until the end of the period you paid for.
+Secure checkout with Stripe.
+
+Checkout runs on Stripe. No call, no contract. When you cancel, access runs until the end of the period you paid for. Prices include VAT where it applies.
 
 ## FAQ
 
@@ -95,7 +103,11 @@ No. The indices come from gas concentrations, heat signals and radar detections 
 
 ### Can I cancel or get a refund?
 
-Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period.
+Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period. If the first month is no use to you, email us within 14 days of your first payment and we refund it in full.
+
+## Read a full issue first
+
+We email you a complete sample issue with its CSV files, so you can check the data before you pay. Sign-up opens with the first issue.
 
 ## Start with this week's issue
 
