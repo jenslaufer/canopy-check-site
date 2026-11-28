@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading China’s industrial cycle from NO2 · Oblique Data</title>
+<meta name="description" content="Does weekly NO2 over China’s industrial regions turn before the official industrial production figures do?">
+<link rel="canonical" href="https://obliquedata.com/research/china-no2/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oblique Data">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Reading China’s industrial cycle from NO2 · Oblique Data">
+<meta property="og:description" content="Does weekly NO2 over China’s industrial regions turn before the official industrial production figures do?">
+<meta property="og:url" content="https://obliquedata.com/research/china-no2/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E7E9EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161C" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/schibsted-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="alternate" type="text/markdown" href="/research/china-no2/index.md">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap">
+<a class="brand" href="/" aria-label="Oblique Data, home"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="logo-frame" x="1" y="1" width="22" height="22"/><path class="logo-ray" d="M2 22 22 8"/></svg><span>Oblique Data</span></a>
+<nav class="nav" aria-label="Main"><ul><li><a href="/weekly/">Weekly</a></li><li><a href="/research/" aria-current="page">Research</a></li><li><a href="/careers/">Careers</a></li></ul></nav>
+</div>
+</header>
+<main id="main">
+<article>
+<header class="page-head">
+<div class="wrap">
+<p class="crumb"><a href="/research/">Research</a></p>
+<p class="status">Research note · Status: method published, results in preparation</p>
+<h1 class="h1" id="s-title">Reading China’s industrial cycle from NO<sub>2</sub></h1>
+<p class="label" style="margin-top:24px">Area: Economy and markets</p>
+<div class="question"><p class="label label-plain">Question</p><p class="lead">Does weekly NO<sub>2</sub> over China’s industrial regions turn before the official industrial production figures do?</p></div>
+</div>
+</header>
+<div class="sec" style="padding-top:0">
+<div class="wrap">
+<dl class="facets">
+<div><dt>Why it matters</dt><dd>China’s industrial production data come out monthly, about two weeks after the month ends. The official PMI is a survey. A weekly measured series could show turns earlier.</dd></div>
+<div><dt>Data</dt><dd>TROPOMI on Sentinel-5P, daily since 2018, about 5.5 × 3.5 km per pixel. Official industrial production from the National Bureau of Statistics of China.</dd></div>
+<div><dt>Method</dt><dd><ol class="method"><li>Mask clouds and snow; keep pixels with quality value of at least 0.75.</li><li>Average over fixed industrial region masks, weighted by area.</li><li>Adjust for weather (wind, temperature, boundary-layer height) and compare each week with the same week in earlier years.</li><li>Compare turning points of the weekly index with monthly industrial production.</li></ol></dd></div>
+<div><dt>What earlier work found</dt><dd>A Banque de France working paper (No. 847, 2021) tested NO<sub>2</sub> on 33 countries. Models with NO<sub>2</sub> nowcast industrial production better than PMI-based benchmarks, and NO<sub>2</sub> detected turning points about 2.5 months before official monthly data. The sample ran from December 2018 to 2020, including the Covid shock.</dd></div>
+<div><dt>Limits</dt><dd>NO<sub>2</sub> also comes from traffic and power plants. Winter heating and snow cover change the signal. Lockdowns and holidays (Chinese New Year) need separate handling.</dd></div>
+<div><dt>Status</dt><dd>Method published, results in preparation. The live index runs in <a href="/weekly/">Oblique Weekly</a>.</dd></div>
+</dl>
+</div>
+<div class="wrap"><p class="back"><a class="arrow-link" href="/research/"><span>All research</span></a></p></div>
+</div>
+</article>
+</main>
+<footer class="site-foot">
+<div class="wrap foot-grid">
+<p><a class="brand" href="/"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect class="logo-frame" x="1" y="1" width="22" height="22"/><path class="logo-ray" d="M2 22 22 8"/></svg><span>Oblique Data</span></a></p>
+<p>Oblique Data is a brand of Solytics GmbH, Karlstein am Main, Germany. Contains modified Copernicus Sentinel data <span class="ph">[2026]</span>. For information only, not investment advice.</p>
+<ul class="foot-links"><li><a href="/legal/">Legal notice</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/careers/">Careers</a></li></ul>
+</div>
+</footer>
+</body>
+</html>
