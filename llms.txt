@@ -2,11 +2,11 @@
 
 > Oblique Data turns unconventional sources into clean, documented data series for traders, analysts, carbon buyers and public-sector teams: measurements from orbit, ship and aircraft signals, public registries and web data. We name every source and every limit, so you can check the work.
 
-Oblique Weekly is a weekly industrial activity index from Sentinel-5P NO2, as a short report and CSV files, for 49 € a month or 490 € a year. Studies are fixed-price analyses of one site, project or region. Operator: headquartered in Singapore, with an office in Zug, Switzerland.
+Oblique Data builds custom data programmes for client questions. Oblique Weekly is its free public index of industrial activity from Sentinel-5P NO2, with CSV files and method. Operator: headquartered in Singapore, with an office in Zug, Switzerland.
 
 ## Product
 
-- [Oblique Weekly](https://obliquedata.com/weekly/index.md): Weekly activity indices from orbit, as CSV, for 49 € a month; method, sources, limits, pricing and FAQ
+- [Oblique Weekly](https://obliquedata.com/weekly/index.md): A free weekly index of industrial activity, measured from orbit; method, sources, limits and FAQ
 
 ## Research
 

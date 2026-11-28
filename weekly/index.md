@@ -2,11 +2,11 @@
 
 Oblique Weekly
 
-# Weekly activity indices from orbit, as CSV, for 49 € a month
+# A free weekly index of industrial activity, measured from orbit
 
-Oblique Weekly turns free Copernicus satellite data into weekly indices for commodity and macro traders. Each Monday you get a short report and the CSV files behind it.
+Oblique Weekly is our free public index of industrial activity, built from Copernicus satellite data. Each Monday you get a short note and the CSV files behind it.
 
-49 € a month or 490 € a year. Card payment via Stripe. Cancel online at any time.
+Free. No account, no payment.
 
 ## Why this exists
 
@@ -63,27 +63,15 @@ China industrial activity index (Sentinel-5P NO2), weekly, weather-adjusted. Sol
 
 Illustration of the weekly chart format. The live chart is published with every issue.
 
-## Pricing
+## Why it is free
 
-The satellite data products we found for commodity markets are sold to funds, mostly by quote and after a sales process. Oblique Weekly is priced for individuals who pay by card.
-
-| | Monthly | Yearly |
-|---|---|---|
-| Price | 49 € a month | 490 € a year (two months free) |
-| Weekly report | yes | yes |
-| CSV files and full history | yes | yes |
-| Chart pages | yes | yes |
-| Cancel | online, any time | online, any time |
-
-Secure checkout with Stripe.
-
-Checkout runs on Stripe. No call, no contract. When you cancel, access runs until the end of the period you paid for. Prices include VAT where it applies.
+Oblique Weekly is free. It shows how we work: open sources, stated limits and data you can check yourself. If you need a series like this for your own question, such as a region, a commodity or a single site, we build it as a data programme. [Talk to us](mailto:hello@obliquedata.com)
 
 ## FAQ
 
 ### Why not pull the data myself?
 
-You can. Every source is public and listed above. The work sits in the processing: daily Sentinel-5P files, cloud and snow masking, a weather model, region masks and a weekly run that does not break. If you already run that pipeline, you probably do not need this. If you would rather spend those hours on your own analysis, 49 € a month buys the cleaned series.
+You can. Every source is public and listed above. The work sits in the processing: daily Sentinel-5P files, cloud and snow masking, a weather model, region masks and a weekly run that does not break. If you already run that pipeline, you probably do not need this. If you would rather spend those hours on your own analysis, take the cleaned series for free.
 
 ### How is this different from PMI?
 
@@ -101,17 +89,17 @@ No track record yet. We do not publish trading backtests. You get the full histo
 
 No. The indices come from gas concentrations, heat signals and radar detections measured from orbit. We do not use high-resolution photos and we do not measure tank levels.
 
-### Can I cancel or get a refund?
+### Why is it free?
 
-Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period. If the first month is no use to you, email us within 14 days of your first payment and we refund it in full.
+Oblique Weekly shows our methods in public. Our work for clients is custom data programmes. The weekly index lets you judge our work before you talk to us.
 
 ## Read a full issue first
 
-We email you a complete sample issue with its CSV files, so you can check the data before you pay. Sign-up opens with the first issue.
+We email you a complete sample issue with its CSV files, so you can check the data before you rely on it. Sign-up opens with the first issue.
 
-## Start with this week's issue
+## Need a series for your own question?
 
-49 € a month or 490 € a year. You get the report, the CSV files and the full history from the first issue.
+Tell us the place, the period and what you need to know. We reply within two working days. [Talk to us](mailto:hello@obliquedata.com)
 
 ---
 
