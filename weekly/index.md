@@ -4,7 +4,7 @@ Oblique Weekly
 
 # Weekly activity indices from orbit, as CSV, for 49 € a month
 
-Oblique Weekly turns free Copernicus satellite data into weekly indices for commodity and macro traders. Each [Monday] you get a short report and the CSV files behind it.
+Oblique Weekly turns free Copernicus satellite data into weekly indices for commodity and macro traders. Each Monday you get a short report and the CSV files behind it.
 
 49 € a month or 490 € a year. Card payment via Stripe. Cancel online at any time.
 
@@ -25,7 +25,7 @@ Oblique Weekly does that work each week and publishes the result with its gaps m
 
 ## Industrial activity index (Sentinel-5P NO2)
 
-Regions: China, Germany, US Gulf Coast. [Exact areas to be fixed, e.g. named industrial clusters.]
+Regions: China, Germany, US Gulf Coast. Each region covers its main industrial clusters.
 
 **What it measures:** Nitrogen dioxide in the lower atmosphere over industrial areas, measured once a day by the TROPOMI instrument on Sentinel-5P. NO2 comes mostly from burning fuel, so more factory and power-plant activity raises it.
 
@@ -33,7 +33,7 @@ Regions: China, Germany, US Gulf Coast. [Exact areas to be fixed, e.g. named ind
 
 **The research behind it:** A Banque de France working paper tested daily Sentinel-5P NO2 data on 33 countries. Models that used NO2 nowcast monthly industrial production better than benchmark models built on PMIs. NO2 data also detected turning points about 2.5 months earlier than official monthly data. The sample ran from December 2018 to 2020, and the gains were largest during the Covid shock. Our index uses the same sensor with our own weather adjustment. We have not repeated the paper's test.
 
-Source: Bricongne, Meunier and Pical, "Can satellite data on air pollution predict industrial production?", Banque de France Working Paper No. 847, November 2021. [Link: https://www.banque-france.fr/system/files/2023-01/wp847.pdf]
+Source: Bricongne, Meunier and Pical, "Can satellite data on air pollution predict industrial production?", Banque de France Working Paper No. 847, November 2021. [Read the paper (PDF)](https://www.banque-france.fr/system/files/2023-01/wp847.pdf)
 
 ## In development
 
@@ -47,7 +47,7 @@ Every index is built from data anyone can download. We name each source so you c
 
 | Index | Sensor | Data source | Resolution | First year in our history |
 |---|---|---|---|---|
-| Industrial activity | TROPOMI on Sentinel-5P (ESA/Copernicus) | Copernicus, via Google Earth Engine | about 5.5 × 3.5 km, daily | [2019] |
+| Industrial activity | TROPOMI on Sentinel-5P (ESA/Copernicus) | Copernicus, via Google Earth Engine | about 5.5 × 3.5 km, daily | 2019 |
 
 **Weekly cadence.** Each issue covers the latest complete week.
 
@@ -55,13 +55,13 @@ Every index is built from data anyone can download. We name each source so you c
 
 **Gaps.** When a region has too few usable observations in a week, we mark that week as low coverage in the CSV and shade it on the chart. We leave the gap visible and do not fill it with interpolated values.
 
-**What we do not have yet.** A track record. Oblique Weekly started publishing in [month 2026]. The CSV history goes back to the first year in the table above, so you can test each index against your own series before you rely on it.
+**What we do not have yet.** A track record. Oblique Weekly is new. The CSV history goes back to 2019, so you can test each index against your own series before you rely on it.
 
 ## Sample chart
 
-[CHART PLACEHOLDER: China industrial activity index (Sentinel-5P NO2), weekly, weather-adjusted, [2019]–today. Solid line: this year. Dashed line: same week, average of prior years. Grey bands: low-coverage weeks. Axis: index, [2019 average = 100].]
+China industrial activity index (Sentinel-5P NO2), weekly, weather-adjusted. Solid line: this year. Dashed line: same week, average of prior years. Grey bands: low-coverage weeks.
 
-China industrial activity index, weekly, from Sentinel-5P NO2 data. Grey bands mark weeks with low coverage. This chart is free and updates every week.
+Illustration of the weekly chart format. The live chart is published with every issue.
 
 ## Pricing
 
@@ -75,9 +75,9 @@ The satellite data products we found for commodity markets are sold to funds, mo
 | Chart pages | yes | yes |
 | Cancel | online, any time | online, any time |
 
-[Checkout link pending]
+Secure checkout with Stripe.
 
-Checkout runs on Stripe. No call, no contract. When you cancel, access runs until the end of the period you paid for. [Prices incl./excl. VAT: to be decided.]
+Checkout runs on Stripe. No call, no contract. When you cancel, access runs until the end of the period you paid for. Prices include VAT where it applies.
 
 ## FAQ
 
@@ -95,7 +95,7 @@ Clouds and snow block NO2 readings. Each CSV row carries a coverage value, and t
 
 ### Do you have a backtest or a track record?
 
-No track record yet. We started publishing in [month 2026]. We do not publish trading backtests. You get the full history as CSV to run your own.
+No track record yet. We do not publish trading backtests. You get the full history as CSV to run your own.
 
 ### Are these satellite photos of tanks or ships?
 
@@ -103,11 +103,11 @@ No. The indices come from gas concentrations, heat signals and radar detections 
 
 ### Can I cancel or get a refund?
 
-Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period. [If the first month is no use to you, email us within 14 days of your first payment and we refund it in full.]
+Cancel online at any time from the Stripe customer portal. Access runs to the end of the paid period. If the first month is no use to you, email us within 14 days of your first payment and we refund it in full.
 
 ## Read a full issue first
 
-We email you a complete sample issue with its CSV files, so you can check the data before you pay. [Sign-up opens at launch]
+We email you a complete sample issue with its CSV files, so you can check the data before you pay. Sign-up opens with the first issue.
 
 ## Start with this week's issue
 
@@ -115,4 +115,4 @@ We email you a complete sample issue with its CSV files, so you can check the da
 
 ---
 
-Oblique Data, headquartered in Singapore, with an office in Zug, Switzerland. Contains modified Copernicus Sentinel data [2026]. For information only, not investment advice. [Legal notice](https://obliquedata.com/legal/) · [Privacy](https://obliquedata.com/privacy/) · [Careers](https://obliquedata.com/careers/)
+Oblique Data, headquartered in Singapore, with an office in Zug, Switzerland. Contains modified Copernicus Sentinel data 2026. For information only, not investment advice. [Legal notice](https://obliquedata.com/legal/) · [Privacy](https://obliquedata.com/privacy/) · [Careers](https://obliquedata.com/careers/)

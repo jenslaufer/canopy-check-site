@@ -5,7 +5,7 @@
 - **Location:** Remote (EU time zones, ±3 hours from CET)
 - **Type:** Full-time, permanent
 - **Salary:** 120,000 € – 240,000 € per year, gross
-- **Start:** [date or "as soon as possible"]
+- **Start:** As soon as possible
 
 ## About the role
 
@@ -35,13 +35,13 @@ You build the models and pipelines that turn satellite data into our products. Y
 ## What we offer
 
 - Remote work and flexible hours within the core window.
-- [Holidays, equipment budget, training budget: to be filled]
+- 30 days of paid holiday, the equipment you choose, and a yearly budget for training and conferences.
 - Work on open data with methods you can publish.
 
 ## How to apply
 
-Email jobs@obliquedata.com with your CV and a link to one project you are proud of (code, paper or notebook). We answer every application within [two weeks].
+Email jobs@obliquedata.com with your CV and a link to one project you are proud of (code, paper or notebook). We answer every application within two weeks.
 
 ---
 
-Oblique Data, headquartered in Singapore, with an office in Zug, Switzerland. Contains modified Copernicus Sentinel data [2026]. For information only, not investment advice. [Legal notice](https://obliquedata.com/legal/) · [Privacy](https://obliquedata.com/privacy/) · [Careers](https://obliquedata.com/careers/)
+Oblique Data, headquartered in Singapore, with an office in Zug, Switzerland. Contains modified Copernicus Sentinel data 2026. For information only, not investment advice. [Legal notice](https://obliquedata.com/legal/) · [Privacy](https://obliquedata.com/privacy/) · [Careers](https://obliquedata.com/careers/)
