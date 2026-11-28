@@ -13,6 +13,7 @@ We are a small, early-stage team that turns satellite measurements into data peo
 ## Open roles
 
 - [Geospatial ML Engineer](https://obliquedata.com/careers/geospatial-ml-engineer/) (full-time, remote)
+- [Field Data Scientist, Novel Sensing](https://obliquedata.com/careers/field-data-scientist/) (full-time, remote, worldwide travel)
 
 ## No fitting role?
 
