@@ -20,6 +20,7 @@ Oblique Weekly is a weekly industrial activity index from Sentinel-5P NO2, as a 
 - [Oblique Data](https://obliquedata.com/index.md): What we do, three areas, how we work, products
 - [Work at Oblique Data](https://obliquedata.com/careers/index.md): How we work and open roles
 - [Geospatial ML Engineer](https://obliquedata.com/careers/geospatial-ml-engineer/index.md): Full-time, remote (EU time zones)
+- [Field Data Scientist, Novel Sensing](https://obliquedata.com/careers/field-data-scientist/index.md): Full-time, remote, worldwide travel including crisis regions
 
 ## Optional
 

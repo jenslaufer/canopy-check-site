@@ -498,6 +498,8 @@ a:active { color: var(--text); text-decoration-color: var(--text); }
 .bullets > li::before { content: ""; position: absolute; left: 0; top: 0.8em; width: 12px; height: 1.5px; background: var(--violet); transform: rotate(-34deg); transform-origin: left center; }
 
 .role { display: grid; gap: 8px; padding-block: 24px; border-block: 1px solid var(--rule); }
+.roles { display: grid; }
+.roles .role + .role { border-top: 0; }
 .role .h3 a { text-decoration: none; }
 .role .h3 a:hover { color: var(--violet); }
 .role .h3 a::after { content: " →"; }
